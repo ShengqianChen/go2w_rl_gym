@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/casia-mais-drl.png" width="500" alt="中国科学院自动化研究所（CASIA） · 多模态人工智能系统全国重点实验室（SKL-MAIS） · DRL CASIA">
+</p>
+
 <div align="center">
   <h1 align="center">Unitree RL GYM</h1>
   <p align="center">

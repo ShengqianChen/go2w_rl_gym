@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/casia-mais-drl.png" width="500" alt="CASIA · State Key Laboratory of Multimodal Artificial Intelligence Systems (SKL-MAIS) · DRL CASIA">
+</p>
+
 This repository offers a quick-start, lightweight approach to controlling a quadruped robot Go2W using reinforcement learning, which is built upon the support and contributions of the following open-source projects. Special thanks to:
 
 - [legged\_gym](https://github.com/leggedrobotics/legged_gym): The foundation for training and running codes.
